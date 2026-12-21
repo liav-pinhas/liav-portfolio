@@ -124,7 +124,7 @@ export default function Hero() {
 
         <div className="flex max-w-xl flex-col gap-1.5 text-[1rem] leading-[1.6] text-[#93a0b3] sm:text-[1.05rem]">
           <p>
-            <strong className="font-semibold text-[#edf1f6]">96.55</strong> cumulative average · Dean&apos;s List
+            <strong className="font-semibold text-[#edf1f6]">97.76</strong> cumulative average · Dean&apos;s List
           </p>
           <p className="font-medium text-[#edf1f6]">PSIM · PSpice · Multisim · MATLAB</p>
           <p>Golani veteran · IDF reserve commander</p>

@@ -22,7 +22,7 @@ const CORE_KNOWLEDGE = [
 ];
 
 const TIMELINE = [
-  { years: "2024 – 2028", title: "B.Sc. Electrical & Electronics Engineering", detail: "Ariel University · 96.55 average · Dean's List (year 1)" },
+  { years: "2024 – 2028", title: "B.Sc. Electrical & Electronics Engineering", detail: "Ariel University · 97.76 average · Dean's List (year 1)" },
   { years: "2023 – Present", title: "Team Commander → Acting Company Operations Officer", detail: "Sayeret Carmeli, IDF Reserves · plans missions, leads the company's drone team" },
   { years: "2019 – 2023", title: "Combat Team Sergeant", detail: "Sayeret Golani · complex operations, specialized equipment · Certificate of Appreciation from the unit commander" },
   { years: "2024 – Present", title: "Volunteering", detail: "PERACH · HaNamer Association · Student Hub" },
@@ -85,7 +85,7 @@ export default function CV() {
         </div>
 
         <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
-          <StatCard value="96.55" label="Cumulative Average" />
+          <StatCard value="97.76" label="Cumulative Average" />
           <StatCard value="98.6" label="First-Year Average" />
           <StatCard value="Dean's List" label="Academic Distinction" />
           <StatCard value="3rd Year" label="B.Sc. EE · Ariel University" />

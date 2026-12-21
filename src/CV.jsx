@@ -11,7 +11,8 @@ import { Download, Mail } from "lucide-react";
 // plain <a download> does nothing inside that preview frame — this file is
 // the real, simpler thing you actually ship.)
 
-const TOOLS = ["PSIM", "PSpice", "Multisim", "MATLAB"];
+const TOOLS = ["PSIM", "PSpice", "Multisim", "MATLAB", "AI Tools · daily"];
+const LAB_EQUIPMENT = ["Oscilloscope", "Digital Multimeter", "Function Generator", "Power Supply"];
 const CORE_KNOWLEDGE = [
   "Signals & Systems",
   "Control Systems",
@@ -22,20 +23,23 @@ const CORE_KNOWLEDGE = [
 ];
 
 const TIMELINE = [
-  { years: "2024 – 2028", title: "B.Sc. Electrical & Electronics Engineering", detail: "Ariel University · 97.76 average · Dean's List (year 1)" },
+  { years: "2024 – 2028", title: "B.Sc. Electrical & Electronics Engineering", detail: "Ariel University · Power Systems & High Voltage · 97.76 average · Dean's List (year 1)" },
   { years: "2023 – Present", title: "Team Commander → Acting Company Operations Officer", detail: "Sayeret Carmeli, IDF Reserves · plans missions, leads the company's drone team" },
   { years: "2019 – 2023", title: "Combat Team Sergeant", detail: "Sayeret Golani · complex operations, specialized equipment · Certificate of Appreciation from the unit commander" },
+  { years: "2023 – Present", title: "Security Professional", detail: "Strategic Facilities · shift-based, high-responsibility role alongside full-time studies" },
   { years: "2024 – Present", title: "Volunteering", detail: "PERACH · HaNamer Association · Student Hub" },
 ];
 
 const CERTS = [
   {
     src: "/certs/deans-list.jpg",
+    thumb: "/certs/thumbs/deans-list.jpg",
     alt: "Ariel University Dean's List certificate for Liav Pinhas",
     label: "Dean's List, Ariel University",
   },
   {
     src: "/certs/golani-appreciation.jpg",
+    thumb: "/certs/thumbs/golani-appreciation.jpg",
     alt: "Certificate of Appreciation from the Sayeret Golani commander",
     label: "Certificate of Appreciation, Sayeret Golani",
   },
@@ -80,7 +84,7 @@ export default function CV() {
           </h2>
           <p className="text-[1.05rem] leading-[1.7] text-[#93a0b3]">
             A quick overview of where I stand academically and what I bring outside the classroom — full
-            coursework and references are in the PDF.
+            coursework is in the PDF.
           </p>
         </div>
 
@@ -115,12 +119,25 @@ export default function CV() {
               <strong className="font-semibold text-[#edf1f6]">PERACH</strong>, the HaNamer Association and
               Student Hub.
             </p>
+            <p className="mt-4 text-[0.98rem] leading-[1.75] text-[#93a0b3]">
+              I also work with <strong className="font-semibold text-[#edf1f6]">AI tools</strong> every day.
+            </p>
           </div>
 
           <div className="h-full rounded-[1.1rem] border border-white/[0.09] bg-white/[0.045] p-7 backdrop-blur-md">
             <p className="mb-4 font-mono text-[0.75rem] uppercase tracking-wider text-[#8190a5]">Tools</p>
             <div className="flex flex-wrap gap-2.5">
               {TOOLS.map((t) => (
+                <Tag key={t} variant="tool">
+                  {t}
+                </Tag>
+              ))}
+            </div>
+            <p className="mb-4 mt-6 font-mono text-[0.75rem] uppercase tracking-wider text-[#8190a5]">
+              Lab Equipment
+            </p>
+            <div className="flex flex-wrap gap-2.5">
+              {LAB_EQUIPMENT.map((t) => (
                 <Tag key={t} variant="tool">
                   {t}
                 </Tag>
@@ -166,7 +183,7 @@ export default function CV() {
                 className="group flex flex-col gap-3 rounded-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#5b9dff]"
               >
                 <img
-                  src={c.src}
+                  src={c.thumb}
                   alt={c.alt}
                   loading="lazy"
                   className="aspect-[3/4] w-full rounded-lg border border-white/[0.12] object-cover object-top transition group-hover:-translate-y-0.5 group-hover:border-[#5b9dff]/60"

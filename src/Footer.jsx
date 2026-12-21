@@ -26,9 +26,14 @@ export default function Footer() {
   return (
     <footer className="border-t border-white/[0.09] px-6 py-12">
       <div className="mx-auto flex max-w-4xl flex-wrap items-center justify-between gap-6">
-        <span className="text-[0.85rem] text-[#8190a5]">
-          © 2026 Liav Pinhas. Built with React &amp; Tailwind.
-        </span>
+        <div className="flex flex-col gap-1">
+          <a href="mailto:liavpinhas@gmail.com" className="text-[0.95rem] font-medium text-[#edf1f6] transition hover:text-[#5b9dff]">
+            liavpinhas@gmail.com
+          </a>
+          <span className="text-[0.85rem] text-[#8190a5]">
+            © {new Date().getFullYear()} Liav Pinhas. Built with React &amp; Tailwind.
+          </span>
+        </div>
 
         <div className="flex items-center gap-2.5">
           <a

@@ -24,8 +24,66 @@ const PROJECTS = [
       "Closed the loop with a PI controller that holds 11.97–11.99 V from 20 W to 50 W",
     ],
     tags: ["PSIM", "Power Electronics", "Flyback / DCM", "PI Control"],
+    schematic: true,
   },
 ];
+
+// Simplified Flyback schematic (primary with RCD clamp and switch Q1,
+// isolated secondary with diode D1, output capacitor and load).
+function FlybackSchematic() {
+  const coil = (x, sweep) =>
+    `M${x} 40` + ` a6.25 6.25 0 0 ${sweep} 0 12.5`.repeat(4);
+  return (
+    <svg
+      viewBox="0 0 320 145"
+      role="img"
+      aria-label="Simplified flyback converter schematic"
+      className="h-auto w-full"
+      fill="none"
+      stroke="#5b9dff"
+      strokeWidth="1.5"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      {/* input source and primary rails */}
+      <circle cx="20" cy="79" r="10" />
+      <path d="M20 69V30H110M20 89V128H110" />
+      {/* RCD clamp */}
+      <path d="M110 100H70V88M70 80V66M60 66H80M60 34H80M70 34V30" />
+      <path d="M64 88H76L70 80Z" fill="#5b9dff" />
+      <path d="M64 80H76" />
+      <path d="M60 66V60l-4-2 8-4-8-4 8-4-4-2V34" />
+      <path d="M80 66V52M74 52H86M74 48H86M80 48V34" />
+      {/* primary winding, transformer core, secondary winding */}
+      <path d="M110 30V40" />
+      <path d={coil(110, 1)} stroke="#34d399" />
+      <path d="M110 90V106H104M104 118H110V128" />
+      <path d="M104 102V122M100 104V120M92 112H100" />
+      <path d="M128 38V92M132 38V92" stroke="#93a0b3" />
+      <path d={coil(150, 0)} stroke="#34d399" />
+      <path d="M150 90V128H275" />
+      <circle cx="118" cy="40" r="2" fill="#34d399" stroke="none" />
+      <circle cx="142" cy="90" r="2" fill="#34d399" stroke="none" />
+      {/* output diode, capacitor and load */}
+      <path d="M150 30V40" />
+      <path d="M150 30H178M190 30H275" />
+      <path d="M178 24V36L190 30Z" fill="#5b9dff" />
+      <path d="M190 24V36" />
+      <path d="M225 30V74M215 74H235M215 80H235M225 80V128" />
+      <path d="M275 30V55l-5 2.5 10 5-10 5 10 5-10 5 10 5-10 5 5 2.5V128" />
+      <g fill="#8190a5" stroke="none" fontFamily="ui-monospace, monospace" fontSize="9">
+        <text x="16" y="82" fontSize="8">+</text>
+        <text x="34" y="96">380 V</text>
+        <text x="70" y="20" textAnchor="middle">clamp</text>
+        <text x="90" y="125" textAnchor="end">Q1</text>
+        <text x="184" y="18" textAnchor="middle">D1</text>
+        <text x="240" y="70">Cout</text>
+        <text x="284" y="76">Load</text>
+        <text x="284" y="88" fill="#34d399">12 V</text>
+      </g>
+    </svg>
+  );
+}
 
 function Tag({ children }) {
   return (
@@ -57,6 +115,12 @@ function ProjectCard({ project }) {
       <span className="text-[0.8rem] uppercase tracking-wide text-[#8190a5]">{project.context}</span>
 
       <p className="text-[0.98rem] leading-[1.7] text-[#93a0b3]">{project.summary}</p>
+
+      {project.schematic && (
+        <div className="rounded-xl border border-white/[0.07] bg-[#0a0d12]/60 p-4">
+          <FlybackSchematic />
+        </div>
+      )}
 
       <div className="grid grid-cols-3 gap-3">
         {project.metrics.map((m) => (

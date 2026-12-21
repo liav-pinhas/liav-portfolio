@@ -148,6 +148,15 @@ export default function Hero() {
           </a>
         </div>
 
+        <a
+          href="#projects"
+          className="group inline-flex items-center gap-2 rounded-full border border-white/[0.09] bg-white/[0.045] px-4 py-2 text-[0.85rem] text-[#93a0b3] backdrop-blur-md transition hover:border-white/[0.16] hover:text-[#edf1f6]"
+        >
+          <span className="font-mono text-[0.72rem] uppercase tracking-wide text-[#34d399]">Latest project</span>
+          Flyback converter, 380 V → 12 V
+          <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-0.5" />
+        </a>
+
         <div className="mt-1 flex items-center gap-3">
           <a
             href="https://github.com/liav-pinhas"

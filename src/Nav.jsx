@@ -18,7 +18,8 @@ export default function Nav() {
             Projects
           </a>
           <a
-            href="#cv"
+            href="/Liav_Pinhas_CV.pdf"
+            download
             className="inline-flex items-center rounded-xl bg-gradient-to-br from-[#3b7dfd] to-[#2f66e0] px-4 py-2.5 text-[0.85rem] font-semibold text-[#061024] shadow-[0_0_0_1px_rgba(91,157,255,0.4)] transition hover:-translate-y-0.5"
           >
             <span className="hidden sm:inline">Download&nbsp;</span>CV

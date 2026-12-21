@@ -124,7 +124,7 @@ export default function Hero() {
 
         <div className="flex max-w-xl flex-col gap-1.5 text-[1rem] leading-[1.6] text-[#93a0b3] sm:text-[1.05rem]">
           <p>
-            <strong className="font-semibold text-[#edf1f6]">97.76</strong> cumulative average · Dean&apos;s List
+            <strong className="font-semibold text-[#edf1f6]">97.76</strong> cumulative average · Dean&apos;s List (1st year)
           </p>
           <p className="font-medium text-[#edf1f6]">PSIM · PSpice · Multisim · MATLAB</p>
           <p>Golani veteran · IDF reserve commander</p>
@@ -139,7 +139,8 @@ export default function Hero() {
             <ArrowRight className="h-[1.05rem] w-[1.05rem]" />
           </a>
           <a
-            href="#cv"
+            href="/Liav_Pinhas_CV.pdf"
+            download
             className="inline-flex items-center gap-2 rounded-xl border border-white/[0.09] bg-white/[0.045] px-6 py-3.5 text-[0.95rem] font-semibold text-[#edf1f6] backdrop-blur-md transition hover:-translate-y-0.5 hover:border-white/[0.16] hover:bg-white/[0.07] active:translate-y-px"
           >
             Download CV

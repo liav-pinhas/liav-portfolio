@@ -87,7 +87,7 @@ export default function CV() {
         <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
           <StatCard value="97.76" label="Cumulative Average" />
           <StatCard value="98.6" label="First-Year Average" />
-          <StatCard value="Dean's List" label="Academic Distinction" />
+          <StatCard value="Dean's List" label="Academic Distinction · Year 1" />
           <StatCard value="3rd Year" label="B.Sc. EE · Ariel University" />
         </div>
 
@@ -106,12 +106,12 @@ export default function CV() {
             <p className="text-[0.98rem] leading-[1.75] text-[#93a0b3]">
               I served as a{" "}
               <strong className="font-semibold text-[#edf1f6]">combat team sergeant in Sayeret Golani</strong>{" "}
-              (2019–2023), managing specialized equipment in complex, high-pressure operations, and today I am
-              a{" "}
+              (2019–2023), managing specialized equipment in complex, high-pressure operations. In the IDF reserves
+              I went on to serve as a team commander, and today I am the{" "}
               <strong className="font-semibold text-[#edf1f6]">
-                team commander and acting company operations officer in the IDF reserves
-              </strong>
-              . Alongside my studies, I volunteer with{" "}
+                acting company operations officer
+              </strong>{" "}
+              and lead the company&apos;s drone team. Alongside my studies, I volunteer with{" "}
               <strong className="font-semibold text-[#edf1f6]">PERACH</strong>, the HaNamer Association and
               Student Hub.
             </p>

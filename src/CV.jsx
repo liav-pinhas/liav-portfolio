@@ -120,7 +120,8 @@ export default function CV() {
               Student Hub.
             </p>
             <p className="mt-4 text-[0.98rem] leading-[1.75] text-[#93a0b3]">
-              I also work with <strong className="font-semibold text-[#edf1f6]">AI tools</strong> every day.
+              I also use <strong className="font-semibold text-[#edf1f6]">AI tools</strong> hands-on every day,
+              for example to build Excel tracking reports.
             </p>
           </div>
 

@@ -121,7 +121,8 @@ export default function CV() {
             </p>
             <p className="mt-4 text-[0.98rem] leading-[1.75] text-[#93a0b3]">
               I also use <strong className="font-semibold text-[#edf1f6]">AI tools</strong> hands-on every day,
-              for example to build Excel tracking reports.
+              for example to build Excel tracking reports and a MATLAB script that checks lab measurements
+              against datasheet limits.
             </p>
           </div>
 
